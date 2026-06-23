@@ -5,15 +5,15 @@ A Verilog HDL implementation of a D (Data) Latch demonstrating level-sensitive s
 Features-
 
 RTL Design in Verilog HDL
-Level-Sensitive Latch Design
-Synthesizable RTL
-Testbench Verification
+Level-Sensitive Latch Design,
+Synthesizable RTL,
+Testbench Verification,
 
 Tools-
-Verilog HDL
-Xilinx Vivado
+Verilog HDL,
+Xilinx Vivado,
 
 Applications-
-Data Storage Elements
-Sequential Logic Design
+Data Storage Elements,
+Sequential Logic Design,
 Digital Systems
